@@ -7968,3 +7968,5 @@
 - [@christian-program](https://github.com/christian-program/)
 
 - [DamilolaAsegun]((https://github.com/DamilolaAsegun)
+
+- [@crastatelvin](https://github.com/crastatelvin) - Agentic AI systems engineer, Bengaluru.
