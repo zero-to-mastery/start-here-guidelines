@@ -1538,6 +1538,8 @@
 
 - [@Eduardafreitass](https://github.com/eduarda-freitass)
 
+- [@eduardo-raiser](https://github.com/eduardo-raiser)
+
 - [@Eduardoalo](https://github.com/Eduardoalo)
 
 - [@Eduardojoya](https://github.com/eduardojoya)
