@@ -7972,8 +7972,8 @@
 
 - [@christian-program](https://github.com/christian-program/)
 
-- [DamilolaAsegun]((https://github.com/DamilolaAsegun)
+- [DamilolaAsegun](https://github.com/DamilolaAsegun)
 
 - [@crastatelvin](https://github.com/crastatelvin)
 
--[hunmenghai](https://github.com/hunmenghai/)
+- [hunmenghai](https://github.com/hunmenghai/)
