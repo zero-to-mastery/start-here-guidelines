@@ -878,6 +878,8 @@
 
 - [@Bugzthebunny](https://github.com/BugzTheBunny)
 
+- [@ronaldxaraujo](https://github.com/ronaldxaraujo)
+
 - [@Bukeeruth](https://github.com/BukeeRuth)
 
 - [@Bunchflood](https://github.com/Bunchflood)
