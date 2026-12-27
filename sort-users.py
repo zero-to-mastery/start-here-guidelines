@@ -20,7 +20,7 @@ def get_user_list(lines):
         username_chars = []
         start_chars = ['-', ' ', '[', '@']
         for letter in line:
-            if letter not in start_chars:
+            if username_chars or letter not in start_chars:
                 if letter == ']':
                     break
                 username_chars.append(letter)
