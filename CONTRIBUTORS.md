@@ -7987,3 +7987,4 @@
 
 - [@edakilicc](https://github.com/edakilicc)
 
+- [Ming-Chi Kuo](https://github.com/mingchikuo)
